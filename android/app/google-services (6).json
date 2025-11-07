@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "62948743035",
+    "project_id": "chattaskapp-f2b1d",
+    "storage_bucket": "chattaskapp-f2b1d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:62948743035:android:f9ad7b0a1224e6f2ab8fde",
+        "android_client_info": {
+          "package_name": "com.example.chat_task_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtaPnrjPOY1fOXRaHbg1GSRQMj0SR3oPI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
